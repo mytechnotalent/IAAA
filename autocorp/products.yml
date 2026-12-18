@@ -1,0 +1,10 @@
+selected: taskflow
+- name: taskflow
+  description: A personal task manager web app
+  status: active
+- name: bookmark-manager
+  description: A bookmark manager with tags and search
+  status: planned
+- name: notes-app
+  description: A markdown notes app with folders
+  status: planned

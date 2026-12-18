@@ -1,0 +1,8 @@
+# Project Instructions
+
+You are helping build AutoCorp.
+
+## Rules
+- Always run tests before committing.
+- Never commit secrets.
+- Prefer small commits.

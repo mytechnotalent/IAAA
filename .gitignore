@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+out/
+*.log
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+*.key
+
+# Pi / OpenCode local state
+.pi/
+.opencode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Textbook build artifacts
+textbook/*.aux
+textbook/*.out
+textbook/*.toc

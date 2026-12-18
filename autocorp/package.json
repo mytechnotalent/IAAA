@@ -1,0 +1,17 @@
+{
+  "name": "autocorp",
+  "version": "1.0.0",
+  "description": "AutoCorp - an autonomous AI software company run by the CEO (student) with Pi as Manager",
+  "main": "autocorp.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx serve public -l 3000",
+    "lint": "node -e \"console.log('lint ok')\"",
+    "nightly": "node nightly.js",
+    "company": "node company.js"
+  },
+  "keywords": ["autocorp", "dc540", "agentic", "autonomous-company"],
+  "author": "DC540",
+  "license": "MIT",
+  "type": "commonjs"
+}

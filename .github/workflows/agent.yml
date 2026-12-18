@@ -1,0 +1,28 @@
+name: Autonomous Company
+
+on:
+  workflow_dispatch:
+  issues:
+    types: [labeled]
+
+jobs:
+  company:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.label.name, 'agent-task')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install -g --ignore-scripts @earendil-works/pi-coding-agent
+      - name: Run AutoCorp
+        env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pi -p "You are the AutoCorp Manager. Run the company pipeline across all products in products.yml. For each product, execute PM -> Engineering -> QA. Escalate blockers to the CEO via needs-human issues. Produce a nightly report. Never merge without CEO approval." \
+            --mode json > company-output.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: company-output
+          path: company-output.json
